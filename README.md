@@ -5,8 +5,8 @@
 <h1 align="center">타임 트위스트 한글패치</h1>
 <p align="center"><strong>역사의 한구석에서…</strong><br>패미컴 디스크 시스템 · 전편과 후편 통합 · 한글판 v0.5 · 패처 v0.5b</p>
 <p align="center">
-  <a href="https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/releases/download/v0.5b/TimeTwistPatcher.exe"><strong>Windows 패처 받기</strong></a>　·　
-  <a href="https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/releases/download/v0.5b/TimeTwist-Patcher-v0.5b.zip">설명서와 패치가 포함된 ZIP</a>　·　
+  <a href="https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/raw/refs/heads/main/downloads/v0.5b/TimeTwistPatcher.exe"><strong>Windows 패처 받기</strong></a>　·　
+  <a href="https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/raw/refs/heads/main/downloads/v0.5b/TimeTwist-Patcher-v0.5b.zip">설명서와 패치가 포함된 ZIP</a>　·　
   <a href="https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/releases/tag/v0.5b">릴리스 보기</a>
 </p>
 <p align="center">한글화　<strong>기타 깎는 노인</strong></p>
@@ -47,7 +47,7 @@
 
 게임 ROM과 닌텐도 FDS BIOS는 배포 파일에 포함되어 있지 않습니다. 일본판 전편과 후편을 모두 준비해 주세요.
 
-1. [TimeTwistPatcher.exe](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/releases/download/v0.5b/TimeTwistPatcher.exe)를 실행합니다. 별도 설치는 필요 없습니다.
+1. [TimeTwistPatcher.exe](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/raw/refs/heads/main/downloads/v0.5b/TimeTwistPatcher.exe)를 실행합니다. 별도 설치는 필요 없습니다.
 2. 일본판 전편(Zenpen)과 후편(Kouhen)을 한꺼번에 패처 창으로 끌어 놓습니다. 파일명이나 입력 순서는 상관없습니다. ZIP 한 개 또는 두 개, 이미 합친 일본판 4면 파일도 인식합니다.
 3. **디스크**, **팩**, **둘 다** 중에서 고릅니다. 기본값은 **둘 다**입니다.
 4. 저장 폴더를 확인한 다음 오른쪽 아래의 **합치고 … 만들기**를 누릅니다. 기본 저장 위치는 패처 옆의 `TimeTwist-KR` 폴더입니다.
@@ -56,7 +56,7 @@
 
 ### BPS로 직접 패치하는 경우
 
-[디스크판 BPS](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/releases/download/v0.5b/TimeTwist-KR-FDS-v0.5.bps)　·　[팩판 BPS](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/releases/download/v0.5b/TimeTwist-KR-MMC5-v0.5.bps)
+[디스크판 BPS](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/raw/refs/heads/main/downloads/v0.5b/TimeTwist-KR-FDS-v0.5.bps)　·　[팩판 BPS](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/raw/refs/heads/main/downloads/v0.5b/TimeTwist-KR-MMC5-v0.5.bps)
 
 각 파일에서 16바이트 FDS 헤더가 있다면 제거한 뒤, **전편 A → 전편 B → 후편 A → 후편 B** 순으로 합칩니다. 두 BPS 모두 이 일본판 4면 합본(262,000바이트, CRC32 `E88E2399`)에 적용합니다. 두 판을 모두 만들 때도 매번 같은 일본판 합본에서 시작하세요. BPS 패처가 확장자를 자동으로 지정한다면 팩판 결과는 `.nes`로 저장하세요.
 
@@ -127,7 +127,7 @@ SHA-256   7b3363b7a49eef06050ab5c29c3ca0070645cecca81e6aa1253c05efa74dd99a
 
 </details>
 
-[게임 파일 해시 전체 보기](docs/HASHES.txt)　·　[배포 파일 SHA-256](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/releases/download/v0.5b/SHA256SUMS.txt)
+[게임 파일 해시 전체 보기](docs/HASHES.txt)　·　[배포 파일 SHA-256](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/raw/refs/heads/main/downloads/v0.5b/SHA256SUMS.txt)
 
 ## 검수 범위
 
@@ -142,4 +142,4 @@ RetroArch 1.22.2와 FCEUmm에서 디스크판과 팩판 모두 처음부터 후�
 - 한글 글꼴　이민서(quiple) 님의 [갈무리](https://github.com/quiple/galmuri) · [SIL Open Font License 1.1](docs/Galmuri-OFL.txt)
 - 팩판의 디스크 처리 코드　[FreeDiskSysROM](https://github.com/rom-weaver/FreeDiskSysROM) 기반 · LGPL v3
 
-[라이선스 및 수정한 펌웨어 소스](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/releases/download/v0.5b/TimeTwist-Notices.zip)는 패처의 **라이선스** 메뉴와 배포 ZIP에도 들어 있습니다.
+[라이선스 및 수정한 펌웨어 소스](https://github.com/OldManCraveGuitars-bit/Fds-Time-Twist-Kr/raw/refs/heads/main/downloads/v0.5b/TimeTwist-Notices.zip)는 패처의 **라이선스** 메뉴와 배포 ZIP에도 들어 있습니다.

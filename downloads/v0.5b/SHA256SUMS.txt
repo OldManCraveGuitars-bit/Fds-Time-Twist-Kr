@@ -1,0 +1,5 @@
+5d15a4fe97059a0bea3c1b61b5a8b21f85be2f5dc74640d022abcfa51cc6d229  TimeTwist-Patcher-v0.5b.zip
+739862e82280623f8f9bda4bb1799349bb83fab28fcb4cbb3c1b914852b658d5  TimeTwistPatcher.exe
+2730ddc621c63471d8794fa43661ca8fabab71205666a0fd84bdbfd949e905ff  TimeTwist-KR-FDS-v0.5.bps
+738696fb94d39babaff052cd27c862639644325be87129427982ee58cc7d382f  TimeTwist-KR-MMC5-v0.5.bps
+19e08cad024d1ca9bc8d0a94e31a9d3e44930987db84489d0c04454c76497bc2  TimeTwist-Notices.zip
