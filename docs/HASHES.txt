@@ -1,0 +1,43 @@
+타임 트위스트 한글패치 v0.5  |  패처 v0.5b
+
+FDS는 16바이트 헤더를 제외하고, NES는 NES 2.0 헤더를 포함해 계산했습니다.
+
+[패치 전 · 일본판 전편 A·B]
+Time Twist - Rekishi no Katasumi de... - Zenpen (Japan).fds
+131,000 bytes
+CRC32     63F06A01
+MD5       6012efc460e648f48504f2c1d9bf4043
+SHA-1     bbfa10026698e01c5dcda7e7f2f86c34c2e2b7b8
+SHA-256   b9424dd29ee195a9fa9ac4f844f058c380e30f7aca741218789fa8611f741916
+
+[패치 전 · 일본판 후편 A·B]
+Time Twist - Rekishi no Katasumi de... - Kouhen (Japan).fds
+131,000 bytes
+CRC32     A7D51BFA
+MD5       134f65bd93a5e5c0abab3e560ff146a8
+SHA-1     e0747e6ba6111fad733c832e6ca7c0172f4c056e
+SHA-256   c9963de403502f99a136235bd97fc6a882658db9a633fcb176e4be67fd21415e
+
+[패치 전 · 일본판 4면 합본]
+TimeTwist-4Sides-JP.fds
+262,000 bytes
+CRC32     E88E2399
+MD5       b310ab0588574a3dff6bc8e594a6c6ca
+SHA-1     ff01d150d86ba00b2e96197d682f0d715a374ee5
+SHA-256   82f69ce705320eb736497e01a5da6ce64847a2f52cee66a51c1fb36cc593cb18
+
+[패치 후 · 한글 디스크판]
+TimeTwist-KR-FDS-v0.5.fds
+262,000 bytes
+CRC32     EAA86D08
+MD5       8dc96983fbf851af2cc3c08ae7e764f9
+SHA-1     7212ba9daac0a4e2ff677a6e88e5d48ab031a4da
+SHA-256   91a4738709af74ad32083a50e2fefd59ab09fb503233ea688171ce2dba5fce1a
+
+[패치 후 · 한글 팩판]
+TimeTwist-KR-MMC5-v0.5.nes
+524,304 bytes
+CRC32     886D739F
+MD5       16866a23aef4054bb1121048782bf0e1
+SHA-1     ec79bc8708cce14b439eaa19d5f78876686bb10d
+SHA-256   7b3363b7a49eef06050ab5c29c3ca0070645cecca81e6aa1253c05efa74dd99a
